@@ -1,6 +1,4 @@
-/* ==========================================
-   1. RESET CSS & GENERAL STYLES
-   ========================================== */
+/* Reset CSS & General styles */
 * {
     padding: 0;
     margin: 0;
@@ -22,9 +20,7 @@ html {
 }
 
 
-/* ==========================================
-   2. HỆ THỐNG LƯỚI GRID TỰ VIẾT (COMMON GRID)
-   ========================================== */
+/* Hệ thống lưới Grid tự viết (Common Grid) */
 .row {
     margin-left: -8px;
     margin-right: -8px;
@@ -59,9 +55,7 @@ html {
 }
 
 
-/* ==========================================
-   3. HEADER & MENU ĐIỀU HƯỚNG (NAVIGATION)
-   ========================================== */
+/* Header & Menu điều hướng (Navigation) */
 #header {
     position: fixed;
     top: 0;
@@ -151,9 +145,7 @@ html {
 }
 
 
-/* ==========================================
-   4. SLIDER BANNER ĐẦU TRANG
-   ========================================== */
+/* Slider banner đầu trang */
 #slider {
     position: relative;
     margin-top: 46px;
@@ -181,9 +173,7 @@ html {
 }
 
 
-/* ==========================================
-   5. BỐ CỤC NỘI DUNG CHUNG (CONTENT SECTIONS)
-   ========================================== */
+/* Bố cục nội dung chung (Content sections) */
 #content .content-section {
     width: 800px;
     padding: 64px 0;
@@ -207,9 +197,7 @@ html {
 }
 
 
-/* ==========================================
-   6. GIỚI THIỆU BAN NHẠC (ABOUT SECTION)
-   ========================================== */
+/* Giới thiệu ban nhạc (About section) */
 #content .about-text {
     font-size: 15px;
     margin-top: 25px;
@@ -245,9 +233,7 @@ html {
 }
 
 
-/* ==========================================
-   7. LỊCH BIỂU DIỄN & ĐỊA ĐIỂM (TOUR SECTION)
-   ========================================== */
+/* Lịch biểu diễn & Địa điểm (Tour section) */
 .tour-section {
     background-color: #000;
 }
@@ -356,9 +342,7 @@ html {
 }
 
 
-/* ==========================================
-   8. LIÊN HỆ GỬI FORM (CONTACT SECTION)
-   ========================================== */
+/* Liên hệ gửi Form (Contact section) */
 .contact-content {
     margin-top: 48px;
 }
@@ -426,17 +410,13 @@ html {
 }
 
 
-/* ==========================================
-   9. BẢN ĐỒ CHI TIẾT (MAP SECTION)
-   ========================================== */
+/* Bản đồ chi tiết (Map section) */
 .map-section img {
     width: 100%;
 }
 
 
-/* ==========================================
-   10. CHÂN TRANG & MẠNG XÃ HỘI (FOOTER SECTION)
-   ========================================== */
+/* Chân trang & Mạng xã hội (Footer section) */
 #footer {
     padding: 64px 16px;
     text-align: center;
@@ -490,9 +470,7 @@ html {
 }
 
 
-/* ==========================================
-   11. KHUNG POPUP MUA VÉ (TICKET MODAL SECTION)
-   ========================================== */
+/* Khung popup mua vé (Ticket modal section) */
 .modal {
     position: fixed;
     top: 0;
